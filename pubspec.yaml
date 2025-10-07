@@ -1,0 +1,21 @@
+name: gn_grid_animator
+description: "Custom Grid Animator Widget"
+version: 1.0.0
+homepage: none
+path: none
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_staggered_animations: ^1.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:

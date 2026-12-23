@@ -1,6 +1,6 @@
 name: gn_grid_animator
-description: "Custom Grid Animator Widget"
-version: 1.0.0
+description: "A customizable Flutter widget for animated grids with smooth index-based scrolling and staggered animations."
+version: 1.1.0
 homepage: none
 path: none
 
